@@ -1,0 +1,1 @@
+from app.extractor.extractors.extractor_text.extractor_text import ExtractorText

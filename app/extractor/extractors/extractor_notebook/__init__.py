@@ -1,0 +1,1 @@
+from app.extractor.extractors.extractor_notebook.extractor_notebook import ExtractorNotebook

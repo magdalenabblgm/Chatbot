@@ -1,0 +1,1 @@
+from app.extractor.extractors.extractor_image.extractor_image import ExtractorImage

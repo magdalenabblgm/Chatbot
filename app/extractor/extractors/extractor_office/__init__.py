@@ -1,0 +1,1 @@
+from app.extractor.extractors.extractor_office.extractor_office import ExtractorOffice

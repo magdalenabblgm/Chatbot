@@ -1,0 +1,1 @@
+from app.extractor.ocr.extractor_ocr import ExtractorOCR

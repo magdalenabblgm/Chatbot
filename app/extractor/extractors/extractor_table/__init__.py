@@ -1,0 +1,1 @@
+from app.extractor.extractors.extractor_table.extractor_table import ExtractorTable
