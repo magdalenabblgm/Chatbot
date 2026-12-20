@@ -70,6 +70,10 @@ class Chunker:
                 # Move to the next chunk position
                 chunk_index += 1
 
+            # Stop when the end of the document has been reached
+            if end >= len(content):
+                break
+
             # Move forward while preserving the configured overlap
             start = end - self.chunk_overlap
 
