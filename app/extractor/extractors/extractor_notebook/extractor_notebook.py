@@ -67,9 +67,7 @@ class ExtractorNotebook(ExtractorBase):
         notebook_metadata = notebook.get("metadata", {})
 
         # Get kernel information if it is available
-        kernel_name = notebook_metadata.get(
-            "kernelspec", {}
-        ).get("name")
+        kernel_name = notebook_metadata.get("kernelspec", {}).get("name")
 
         # Store additional information about the notebook
         metadata = {
@@ -79,9 +77,4 @@ class ExtractorNotebook(ExtractorBase):
         }
 
         # Create a common Document object containing the extracted content
-        return Document(
-            content=content,
-            source_path=str(file_path),
-            document_type="ipynb",
-            metadata=metadata
-        )
+        return Document(content=content, source_path=str(file_path), document_type="ipynb", metadata=metadata)

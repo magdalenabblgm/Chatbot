@@ -4,11 +4,7 @@ from app.data_models.document import Document
 
 
 class Chunker:
-    def __init__(
-        self,
-        chunk_size: int = 1000,
-        chunk_overlap: int = 200
-    ):
+    def __init__(self, chunk_size: int = 1000, chunk_overlap: int = 200):
         # Store the maximum number of characters allowed in one chunk
         self.chunk_size = chunk_size
 

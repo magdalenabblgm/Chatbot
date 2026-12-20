@@ -2,14 +2,7 @@ from uuid import uuid4
 
 
 class Document:
-    def __init__(
-        self,
-        content: str,
-        source_path: str,
-        document_type: str,
-        metadata: dict = None,
-        document_id: str = None
-    ):
+    def __init__(self, content: str, source_path: str, document_type: str, metadata: dict = None, document_id: str = None):
         # Generate a unique identifier if one is not provided
         self.document_id = document_id or str(uuid4())
 

@@ -2,14 +2,7 @@ from uuid import uuid4
 
 
 class Chunk:
-    def __init__(
-        self,
-        document_id: str,
-        content: str,
-        chunk_index: int,
-        metadata: dict = None,
-        chunk_id: str = None
-    ):
+    def __init__(self, document_id: str, content: str, chunk_index: int, metadata: dict = None, chunk_id: str = None):
         # Generate a unique identifier if one is not provided
         self.chunk_id = chunk_id or str(uuid4())
 

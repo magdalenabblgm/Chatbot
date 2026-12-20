@@ -45,9 +45,4 @@ class ExtractorImage(ExtractorBase):
             }
 
         # Create a common Document object containing the recognized text
-        return Document(
-            content=content,
-            source_path=str(file_path),
-            document_type=file_path.suffix.lower().lstrip("."),
-            metadata=metadata
-        )
+        return Document(content=content, source_path=str(file_path), document_type=file_path.suffix.lower().lstrip("."), metadata=metadata)

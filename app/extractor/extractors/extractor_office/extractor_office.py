@@ -147,10 +147,7 @@ class ExtractorOffice(ExtractorBase):
         content_parts = []
 
         # Iterate through all slides and keep track of their numbers
-        for slide_number, slide in enumerate(
-            presentation.slides,
-            start=1
-        ):
+        for slide_number, slide in enumerate(presentation.slides, start=1):
             # Add the slide number to preserve the presentation structure
             content_parts.append(f"Slide {slide_number}")
 
@@ -166,9 +163,7 @@ class ExtractorOffice(ExtractorBase):
                     # Iterate through all rows in the table
                     for row in shape.table.rows:
                         # Extract text from every cell in the current row
-                        row_content = " | ".join(
-                            cell.text for cell in row.cells
-                        )
+                        row_content = " | ".join(cell.text for cell in row.cells)
 
                         # Add the converted table row to the extracted content
                         content_parts.append(row_content)
