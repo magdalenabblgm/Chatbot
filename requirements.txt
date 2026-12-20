@@ -6,3 +6,5 @@ Pillow==13.0.0
 pytesseract==0.3.13
 markitdown[docx,xlsx,pptx]==0.1.10
 ollama==0.6.1
+psycopg[binary]==3.3.10
+pgvector==0.5.1
