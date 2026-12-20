@@ -1,0 +1,1 @@
+from app.extractor.extractor_factory.extractor_factory import ExtractorFactory

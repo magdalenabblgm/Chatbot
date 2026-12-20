@@ -15,10 +15,7 @@ class ExtractorOCR:
 
         # Use Tesseract OCR to recognize text inside the image
         # The selected language determines which characters can be recognized
-        extracted_text = pytesseract.image_to_string(
-            image,
-            lang=self._language
-        )
+        extracted_text = pytesseract.image_to_string(image, lang=self._language)
 
         # Return the recognized text as a string
         return extracted_text
