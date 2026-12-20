@@ -1,11 +1,9 @@
+
 from abc import ABC, abstractmethod
 from app.data_models.document import Document
 
 
 class ExtractorBase(ABC):
-    def __init__(self):
-        pass
-
     @abstractmethod
     def extract(self, source_path: str) -> Document:
         # Extract and normalize the content from the source file
