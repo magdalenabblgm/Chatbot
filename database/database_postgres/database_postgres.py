@@ -2,7 +2,7 @@ from pathlib import Path
 import psycopg
 from psycopg.rows import dict_row
 from pgvector.psycopg import register_vector
-from app.database.database_base import DatabaseBase
+from database.database_base import DatabaseBase
 
 
 class DatabasePostgres(DatabaseBase):

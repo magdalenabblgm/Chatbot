@@ -1,3 +1,0 @@
-from app.database.database_tables.database_table_base import DatabaseTableBase
-from app.database.database_tables.database_table_document import DatabaseTableDocument
-from app.database.database_tables.database_table_chunk import DatabaseTableChunk

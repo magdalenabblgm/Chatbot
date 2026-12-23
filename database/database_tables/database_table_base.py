@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from app.database.database_base import DatabaseBase
+from database.database_base import DatabaseBase
 
 
 class DatabaseTableBase(ABC):

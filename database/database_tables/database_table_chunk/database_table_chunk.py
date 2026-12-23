@@ -1,4 +1,4 @@
-from app.database.database_tables.database_table_base import DatabaseTableBase
+from database.database_tables.database_table_base import DatabaseTableBase
 
 
 class DatabaseTableChunk(DatabaseTableBase):
