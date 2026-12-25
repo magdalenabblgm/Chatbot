@@ -1,19 +1,18 @@
-pypdf==7.4.1
+
+# Document extraction and processing
+pypdf==7.4.2
 python-docx==1.2.0
 openpyxl==3.1.5
 python-pptx==1.0.2
 Pillow==13.0.0
 pytesseract==0.3.13
 markitdown[docx,xlsx,pptx]==0.1.10
-ollama==0.6.1
-psycopg[binary]==3.3.10
-pgvector==0.5.1
 
 # LLM integration
-ollama==0.6.1
+ollama==0.6.5
 
 # PostgreSQL driver and vector support
-psycopg[binary]==3.3.10
+psycopg[binary]==3.3.11
 pgvector==0.5.1
 
 # SQLAlchemy database layer and migrations
@@ -21,5 +20,5 @@ sqlalchemy==2.1.10
 python-dotenv==1.2.4
 alembic==1.20.1
 
-# Credentials configuration model (SecretStr)
+# Credentials configuration model
 pydantic==2.14.4
