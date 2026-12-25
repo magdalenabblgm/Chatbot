@@ -8,3 +8,18 @@ markitdown[docx,xlsx,pptx]==0.1.10
 ollama==0.6.1
 psycopg[binary]==3.3.10
 pgvector==0.5.1
+
+# LLM integration
+ollama==0.6.1
+
+# PostgreSQL driver and vector support
+psycopg[binary]==3.3.10
+pgvector==0.5.1
+
+# SQLAlchemy database layer and migrations
+sqlalchemy==2.1.10
+python-dotenv==1.2.4
+alembic==1.20.1
+
+# Credentials configuration model (SecretStr)
+pydantic==2.14.4
